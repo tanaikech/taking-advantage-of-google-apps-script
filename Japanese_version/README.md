@@ -1357,6 +1357,7 @@ Javascript ライブラリ
 - [AIによる受動的な書き換えをやめよう：gdocumentorを活用したGoogleドキュメントでの「エージェント型コーチング」](https://gist.github.com/tanaikech/45dd7398a47f8fa2c3bea6d23d2ce626)
 - [Google Apps ScriptとGemini Decisions APIを用いた「出力トークンゼロ」のAI活用](https://gist.github.com/tanaikech/270a6d4e1898431d7a4bc2c36074485f)
 - [Gemini Decisions API を使用したドキュメントおよび画像の監査](https://gist.github.com/tanaikech/fbf5b1aa345ea7a51f0f16d978d9197c)
+- [家族の抗がん剤しびれ対策を Gemini・Antigravity と協働研究した実践記](https://gist.github.com/tanaikech/79b726b62fdd7bc8f1a77333a6271feb)
 
 <a name="mcp"></a>
 

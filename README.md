@@ -1377,6 +1377,7 @@ In this case, the APIs and resources of Microsoft are used with Google Apps Scri
 - [Stop Passive AI Rewrites: Agentic Coaching in Google Docs with gdocumentor](https://gist.github.com/tanaikech/45dd7398a47f8fa2c3bea6d23d2ce626)
 - [Zero-Output-Token AI in Google Apps Script with Gemini Decisions API](https://gist.github.com/tanaikech/270a6d4e1898431d7a4bc2c36074485f)
 - [Auditing Documents & Images with Gemini Decisions API](https://gist.github.com/tanaikech/fbf5b1aa345ea7a51f0f16d978d9197c)
+- [Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity](https://gist.github.com/tanaikech/79b726b62fdd7bc8f1a77333a6271feb)
 
 <a name="mcp"></a>
 
