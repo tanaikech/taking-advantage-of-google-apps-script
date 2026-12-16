@@ -115,6 +115,7 @@ Japanese version of this list is [here](https://github.com/tanaikech/taking-adva
 - [Localized Fluid Dynamics Framework for High-Resolution Urban Torrential Rain Prediction via High-Density Netatmo Citizen-Science Sensor Networks](https://essopenarchive.org/doi/abs/10.22541/essoar.15006817/v1)
 - [Unification Theory of Lithosphere-Atmosphere-Ionosphere Coupling via Acoustic-Gravity Waves (LAIC-AGW) and Quantitative Pre- and Post-Seismic Anomaly Verification Using Ultra-Dense IoT Weather Sensor Networks](https://essopenarchive.org/doi/abs/10.22541/essoar.15007109/v1)
 - [Autonomous Discovery of Unified Multi-Hazard Prediction Theory from Netatmo IoT Weather Big Data Using AlphaEvolve](https://zenodo.org/records/23354598)
+- [Multi-Physics Coupled Theoretical Simulation and Optimal Intervention Design of Peripheral Compression and Cooling for Preventing Taxane-Induced Peripheral Neuropathy](https://doi.org/10.5281/zenodo.25227519)
 
 <br>
 

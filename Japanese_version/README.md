@@ -114,6 +114,7 @@
 - [高密度Netatmo市民科学センサーネットワークを用いた高解像度都市型豪雨予測のための局所化流体動力学フレームワーク](https://essopenarchive.org/doi/abs/10.22541/essoar.15006817/v1)
 - [音響重力波を介した岩石圏・大気圏・電離圏結合（LAIC-AGW）の統一理論と、超高密度IoT気象センサー網を用いた地震前後の異常の定量的検証](https://essopenarchive.org/doi/abs/10.22541/essoar.15007109/v1)
 - [AlphaEvolveを用いたNetatmo IoT気象ビッグデータからの統合的マルチハザード予測理論の自律的発見](https://zenodo.org/records/23354598)
+- [タキサン系化学療法誘発性末梢神経障害（CIPN）予防のための末梢圧迫・冷却介入に関するマルチフィジックス連成理論シミュレーションと最適介入設計](https://zenodo.org/records/25227519)
 
 <br>
 
