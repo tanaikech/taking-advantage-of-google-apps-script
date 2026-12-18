@@ -720,6 +720,10 @@ Javascript ライブラリ
 
 > 1 次元配列と 2 次元配列から値を検索する場合、V8 ランタイムが使用できるようになった後、JSON オブジェクト、Set オブジェクト、Map オブジェクトを使用します。 しかし、私はこの状況のプロセス コストを測定したことがありませんでした。 この投稿では、JSON オブジェクト、Set オブジェクト、および 1 次元配列と 2 次元配列から変換された Map オブジェクトを使用して値を検索する場合の処理コストを紹介します。
 
+### [Gemini Decision 2 と Decision 1 のベンチマーク比較](https://gist.github.com/tanaikech/4016e8c3e5bb1ec72b7d6fb58a77a609)
+
+> **Gemini Decision 2 (`gemini-decision-2`)** と **Gemini Decision 1 (`gemini-decision-1`)** を、**Python (`requests`)** および **Google Apps Script (`UrlFetchApp`)** 環境において、同一の架空サンプルデータセットを用いてベンチマーク比較しました（実施回数：312ペア、HTTP `200 OK` リクエスト数：2,376回、再試行回数：0回、出力トークン数：0、実行コスト：1回あたり$0.345）。**パターンA**（5〜50個の個別入力）および**パターンB**（判定基準数 N=1）において、`gemini-decision-2` は `gemini-decision-1` よりも **1.24倍〜1.67倍高速** でした。一方、判定基準数が50〜1,000個の場合は `gemini-decision-1` の方が高速でした。両パターンを通じて、`gemini-decision-2` はバイナリチェック（二値判定）をより多く自動処理し（「0.85未満」のスコアによるエスカレーション率を54.4%から33.9%に低減）、`score`（信頼度スコア）の傾向を調整しました。また、判定の一致率は `gemini-decision-2` が98.0%であったのに対し `gemini-decision-1` は63.2%であり、バッチ処理における判定の逆転（フリップ）は0件でした。
+
 <br>
 
 <a name="communities"> </a>

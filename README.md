@@ -739,6 +739,10 @@ Javascript library
 
 > When a value is searched from the 1-dimensional array and a 2-dimensional array, after V8 runtime could be used, I use JSON object, Set object, and Map Object. But, I had never measured the process cost of this situation. In this post, I would like to introduce the process cost for searching a value using a JSON object, Set object, and Map object converted from the 1-dimensional array and 2-dimensional array.
 
+### [Benchmarking Gemini Decision 2 vs. Decision 1](https://gist.github.com/tanaikech/4016e8c3e5bb1ec72b7d6fb58a77a609)
+
+> We benchmarked **Gemini Decision 2 (`gemini-decision-2`)** against **Gemini Decision 1 (`gemini-decision-1`)** across **Python (`requests`)** and **Google Apps Script (`UrlFetchApp`)** using identical fictional sample datasets (**312 paired runs**, **2,376 HTTP `200 OK` requests**, `0` retries, `0` output tokens, `$0.345` per runtime). On **Pattern A** (`5–50` separate inputs) and **Pattern B** at `N = 1` criterion, `gemini-decision-2` is **`1.24x`–`1.67x` faster than `gemini-decision-1`**, whereas `gemini-decision-1` leads at `50–1,000` criteria. Across both patterns, `gemini-decision-2` auto-handles more binary checks (cutting `< 0.85` escalations from `54.4%` to `33.9%`), shifts `score` confidence, agrees `98.0%` vs. `63.2%`, and shows `0` batch-packing flips.
+
 <br>
 
 <a name="communities"></a>
